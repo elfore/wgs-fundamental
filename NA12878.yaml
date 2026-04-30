@@ -1,0 +1,8 @@
+workdir: /mnt/gpfs/Users/yangjinxurong/projects/WGS/Hypertension/result
+genome_version: hg38
+seqmode: PE
+trim_galore_par: --length 30 -e 0.12 --illumina -q 10
+fastp_par: -Q 
+bwa_t: 20
+sample:
+  NA12878: /mnt/gpfs/Dataset/03.standard_seqdata/RawData/GeneMind/PL251218-2/Sample_CP25000926-PL251218-2-CN001477-S10-D06-L02-UDI40/CP25000926-PL251218-2-CN001477-S10-D06-L02-UDI40_combined_R1.fastq.gz;/mnt/gpfs/Dataset/03.standard_seqdata/RawData/GeneMind/PL251218-2/Sample_CP25000926-PL251218-2-CN001477-S10-D06-L02-UDI40/CP25000926-PL251218-2-CN001477-S10-D06-L02-UDI40_combined_R2.fastq.gz;
